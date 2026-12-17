@@ -4,20 +4,44 @@
         "prod_title": "Oats",
         "prod_price": 48,
         "prod_amount": 1,
-        "prodImg":"/Images/oats.png"
+        "prodImg":"/Images/oats.png",
+        "alt_img":"Image of Oats",
+        "popular": true
     },
     {
         "prod_id": 2,
         "prod_title": "Red Onions",
         "prod_price": 36,
         "prod_amount": 0.5,
-        "prodImg":"/Images/red onions.png"
+        "prodImg":"/Images/red onions.png",
+        "alt_img":"Image of Red Onions",
+        "popular": true
     },
     {
         "prod_id": 3,
         "prod_title": "Garlic",
         "prod_price": 48,
         "prod_amount": 0.2,
-        "prodImg":"/Images/garlic.png"
-    } 
+        "prodImg":"/Images/garlic.png",
+        "alt_img":"Image of Garlic",
+        "popular": true
+    },
+    {
+        "prod_id": 4,
+        "prod_title": "Carrots",
+        "prod_price": 48,
+        "prod_amount": 0.2,
+        "prodImg":"/Images/carrots.png",
+        "alt_img":"Image of Carrots",
+        "popular": false
+    },
+    {
+        "prod_id": 5,
+        "prod_title": "Tomatoes",
+        "prod_price": 48,
+        "prod_amount": 0.2,
+        "prodImg":"/Images/tomato.jpg",
+        "alt_img":"Image of Tomatoes",
+        "popular": false
+    }    
 ]

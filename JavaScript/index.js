@@ -19,9 +19,6 @@ function navToggleClose() {
     navMenu.classList.remove("open")
 };
 
-
-
-
 async function loadJSON(file) {
     try {
         const response = await fetch(file);
@@ -34,13 +31,21 @@ async function loadJSON(file) {
         const prodContainer = document.getElementById("prodContainer")
         console.log(prodContainer);
 
-        products.forEach(product => {
+        const landingPage = prodContainer.classList.contains("cardContainer")
+
+        let productDisplay = products;
+
+        if (landingPage){
+            productDisplay = products.filter(product => product.popular === true);
+        }
+
+        productDisplay.forEach(product => {
             const cardItem = document.createElement("li");
             cardItem.classList.add("cardItem")
             cardItem.innerHTML=
             `
                 <div class="cardPreview">
-                    <img src="${product.prodImg}" alt="Oats">
+                    <img src="${product.prodImg}" alt="${product.alt_img}">
                     <button class="cardBtn">Add to basket <span>&#8593;</span></button>
                 </div>
 
@@ -62,5 +67,8 @@ async function loadJSON(file) {
     }
 }
 
-loadJSON("/JSON/products.json");
+if (document.getElementById("prodContainer")){
+    loadJSON("/JSON/products.json");
+}
+
 

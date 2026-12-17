@@ -11,40 +11,59 @@
     <!--
     Header
     -->
-    <header>
-        <button>
-            -
-        </button>
-        <a href="/index.html">FRAM</a>
+    <header class="headerSection">
 
+        <button id="navBtnOpen">
+                <!--Note! Unicode for the icon. HTML=&#9776; JS=\u2630-->
+            <span class="navIcon">&#9776;</span>
+        </button>
+
+         <a  class="logoNav" href="/index.html">FRAM</a>
+        
         <!--Output is used to display the result of an calculation: Add To Basket-->
-        <output>0</output>
+        <output class="displayCartNr">0</output>
 
     </header>
-    
+
     <!--
     Navbar
     -->
-    <nav>
-        <button>
-            X
-        </button>
-        <a href="/index.html">FRAM</a>
-        <ul>
-            <li><a href="/HTML/product.html">Products</a></li>
-            <li><a href="/HTML/chatbot.html">Chatbot</a></li>
+    <nav id="navMenu" class="navOverlay">
+        
+        <div class="navHeader">
+            <button id="navBtnClose">
+                <!--Note! Unicode for the icon. HTML=&#9776; JS=\u2630-->
+                <span class="navIcon">X</span>
+            </button>
+
+            <a class="logoNav" href="/index.html">FRAM</a>
+        </div>
+
+
+        <ul class="navOverlayContent">
+            <li><a class="navLinks" href="/HTML/product.html">Products</a></li>
+            <li><a class="navLinks" href="/HTML/chatbot.html">Chat</a></li>
+            <li><a class="navLinks" href="">Checkout</a></li>
         </ul>
+        
     </nav>
 
     <main>
         <section class="productSection">
-            <h2>produce</h2>
+            <h1>produce</h1>
             <p>
                 Explore our selection of seasonal produce, sourced directly from local farms to ensure peak freshness and quality. 
                 Every item is chosen with care, supporting sustainable practices and bringing the best of the harvest to your table
             </p>
 
+            <ul id="prodContainer" class="produceContainer">
+
+                            
+            </ul>
+            
+
         </section>
+        
 
         <section class="partnerSection">
 
@@ -59,27 +78,31 @@
 
 
     <!--Footer section with a form to sign up for newsletter-->
-    <footer>
-        <h2>FRAM</h2>
+    <footer class="footerSection">
 
-        <hr>
+        <h2 class="logoNav">FRAM</h2>
 
-        <h3>stay updated</h3>
+        <hr class="dividerFooter">
 
-        <p>Sign up for our newsletter to be the first to know about new produce or other exciting news!</p>
+        <div class="newsletterContainer">
+            <h3>stay updated</h3>
 
-        <form>
-            <label for="customerName"></label>
-            <input type="text" id="customerName" name="customerName" placeholder="First name" required>
+            <p>
+                Sign up for our newsletter to be the first to know about new produce or other exciting news!
+            </p>
 
-            <label for="customerEmail"></label>
-            <input type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" required>
+            <form class="inputForm">
+                <input class="fromInput" type="text" id="customerName" name="customerName" placeholder="First name" aria-label="Name" required >
 
-            <button type="submit">Send</button>
-        </form>
+                <input class="fromInput" type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" aria-label="Email address" required>
+
+                <button class="inputBtn" type="submit">Send</button>
+            </form>
+        </div>
+
 
     </footer>
 
-    <script src=""></script>
+    <script src="/JavaScript/index.js" defer></script>
 </body>
 </html>

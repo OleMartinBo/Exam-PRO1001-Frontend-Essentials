@@ -481,6 +481,29 @@ produce SECTION
 ----------------------------------------
 */
 
+.productSection{
+  padding: 64px 42px;
+}
+
+.productSection h1{
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.productSection p{
+  width: 50%;
+  margin-bottom: 46px;
+}
+
+.produceContainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 28px;
+}
+
+.produceContainer .cardItem {
+  width: auto;
+}
 
 
 
@@ -683,6 +706,11 @@ ORDER SECTION MOBILE
 PRODUCE SECTION MOBILE 
 ----------------------------------------
 */
+
+.productSection{
+  padding: 64px 18px;
+}
+
 .produceSection {
   padding: 64px 18px;
 }
@@ -705,6 +733,28 @@ PRODUCE SECTION MOBILE
 
 .cardAmount{
   font-size: var(--body-lg-mobile);
+}
+
+/*
+----------------------------------------
+produce page SECTION MOBILE 
+----------------------------------------
+*/
+
+.produceContainer{
+  grid-template-columns: 1fr;
+}
+
+.productSection h1{
+  margin-bottom: 24px;
+}
+
+.productSection p{
+  width: 100%;
+}
+
+.produceContainer .cardItem img {
+  aspect-ratio: 3/2;
 }
   
 /*
