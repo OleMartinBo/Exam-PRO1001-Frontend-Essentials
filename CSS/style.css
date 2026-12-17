@@ -536,6 +536,15 @@ produce SECTION
   height:401px;
   border:0; 
 }
+
+/******Chat page******/ 
+
+/*
+----------------------------------------
+ Chat SECTION 
+----------------------------------------
+*/
+
 /*
 ----------------------------------------
 footer SECTION 
@@ -775,7 +784,7 @@ produce page SECTION MOBILE
   margin-bottom: 24px;
 }
 
-.productInfo{
+.productInfo {
   width: 100%;
 }
 
@@ -793,7 +802,6 @@ produce page SECTION MOBILE
   padding: 48px 0px 48px 0px;
 }
 
-
 .partnerSection h2{
   padding: 0px 42px;
 }
@@ -802,7 +810,7 @@ produce page SECTION MOBILE
   padding: 24px 18px;
   border-left: none ;
 }
-  
+
 /*
 ----------------------------------------
 FOOTER SECTION MOBILE 
