@@ -69,8 +69,12 @@
 
              <!--Article is used as these are two self contained containers, like a info post on the page -->
             <article class="infoBox">
-                <h2>shop our seasonal selection</h2>
-                <p class="infoText">Updated every week</p>
+
+                <div  class="infoHeader">
+                    <h2>shop our seasonal selection</h2>
+                    <p class="infoText">Updated every week</p>
+                </div>
+
                 
                 <img class="infoImg" src="/Images/vegetables.png" alt="Image of various vegetables">
                 
@@ -81,9 +85,10 @@
             <div class="dividerLine"></div>
 
             <article class="infoBox">
-                <h2>ask us about anything</h2>
-                <p class="infoText">All your questions answered</p>
-                
+                <div  class="infoHeader">
+                    <h2>ask us about anything</h2>
+                    <p class="infoText">All your questions answered</p>
+                </div>
                 <img class="infoImg" src="/Images/field.png" alt="Image of a man pointing his finger out towards the filed where produce is grown">
                
                 <p class="infoText">New produce is added continuously as time goes by and the season change.</p>
@@ -102,7 +107,7 @@
             <ol class="orderContainer">
                 <li class="orderList">
                     <h3>order groceries</h3>
-                    <div>
+                    <div class="orderBox">
                         <p>
                             Fram is circular service that ensures your kitchen is always stocked with the essentials you need. 
                             Browse our seasonal selection, choose your items, and place your order online.
@@ -165,11 +170,9 @@
             </p>
 
             <form class="inputForm">
-                <label class="inputLabel" for="customerName"></label>
-                <input class="fromInput" type="text" id="customerName" name="customerName" placeholder="First name" required>
+                <input class="fromInput" type="text" id="customerName" name="customerName" placeholder="First name" aria-label="Name" required >
 
-                <label class="inputLabel" for="customerEmail"></label>
-                <input class="fromInput" type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" required>
+                <input class="fromInput" type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" aria-label="Email address" required>
 
                 <button class="inputBtn" type="submit">Send</button>
             </form>

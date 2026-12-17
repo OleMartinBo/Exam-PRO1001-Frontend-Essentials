@@ -11,12 +11,12 @@ navBtnClose.addEventListener("click", navToggleClose)
 Functions that toggle the nav menu from close to open.
 */
 function navToggleOpen() {
-    navMenu.style.width = "33%";
+    navMenu.classList.add("open")
 
 };
 
 function navToggleClose() {
-    navMenu.style.width = "0%";
+    navMenu.classList.remove("open")
 };
 
 
@@ -62,5 +62,5 @@ async function loadJSON(file) {
     }
 }
 
-loadJSON("JSON/products.json");
+loadJSON("/JSON/products.json");
 

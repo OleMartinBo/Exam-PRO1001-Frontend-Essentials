@@ -32,7 +32,7 @@ Colors and text global scope
   --accent-text-mobile: 16px;
   --body-text-mobile: 16px;
   --body-lg-mobile: 18px;
-  --prod-card-title-mobile: 22px;
+  --prod-card-title-mobile: 20px;
 }
 /*
 ----------------------------------------
@@ -56,8 +56,8 @@ Global Styling desktop
 */
 
 body {
-  margin: 0px;
-  padding: 0px;
+  background-color: var(--cream-color);
+  margin: 0;
   font-family: Arimo-Regular, Arial, Helvetica, sans-serif;
 }
 
@@ -84,7 +84,6 @@ body {
 
 .navLinks {
   font-size: var(--header);
-  font-family: Arimo-Regular, Arial, Helvetica, sans-serif;
   color: var(--dark-color);
   text-decoration: none;
   text-transform: uppercase;
@@ -94,44 +93,40 @@ body {
   text-decoration: underline;
 }
 
-h1,
-h2,
-h3 {
-  margin: 0 0;
+h1,h2,h3 {
+  margin: 0;
+  font-weight: 400;
 }
 
-h1 {
-  font-size: 200px;
-  font-family: FrankRuhlLibre-Light, "Times New Roman", Times, serif;
-  font-weight: 100;
-}
-
-h2 {
+h1,h2 {
   font-size: var(--header);
-  font-weight: 100;
+
+}
+
+h2, h3 {
   text-transform: uppercase;
 }
 
 h3 {
   font-size: var(--sub-header);
-  font-weight: 100;
-  text-transform: uppercase;
+}
+
+p {
+  margin: 0;
+  font-size: var(--body-text);
 }
 
 .heroText {
   font-size: var(--header);
-  font-family: Arimo-Regular;
   text-transform: uppercase;
 }
 
 .infoText {
   font-size: var(--body-lg);
-  margin: 0px 0px;
 }
 
 .linkBtn {
   font-size: var(--body-text);
-  font-family: Arimo-Regular;
   padding: 10px 16px;
   border-radius: 8px;
   background-color: var(--red-default-color);
@@ -146,7 +141,8 @@ h3 {
   background-color: var(--red-hover-color);
 }
 
-ul {
+ul,ol {
+  margin: 0;
   padding: 0px;
 }
 
@@ -162,35 +158,37 @@ li {
 
 /*
 ----------------------------------------
-Styling mobile
-----------------------------------------
-*/
-
-/*
-----------------------------------------
 HEADER SECTION 
 ----------------------------------------
 */
-.headerSection {
+.headerSection, .navHeader {
   position: sticky;
   top: 0;
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   height: 72px;
-  justify-content: space-between;
-  background-color: var(--cream-color);
-  transition: 0.3s;
   padding: 0px 46px;
   z-index: 2;
-  margin: 0px;
   border-bottom: 1px solid var(--dark-color);
+  background-color: var(--cream-color);
+}
+
+.headerSection button, .navHeader button {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.headerSection .logoNav, .navHeader .logoNav {
+  grid-column: 2;
+  justify-self: center;
 }
 
 .displayCartNr {
   background-color: var(--green-default-color);
   padding: 10px 25px;
   border-radius: 50px;
+  justify-self: end;
 }
 
 .displayCartNr:hover {
@@ -211,36 +209,27 @@ NAV SECTION
 }
 
 .navOverlay {
+  display: flex;
+  flex-direction: column;
   position: fixed;
   top: 0%;
   left: 0%;
   height: 100%;
   width: 0%;
   z-index: 3;
-  background-color: var(--green-hover-color);
   overflow-x: hidden;
-  transition: 0.2s;
-  display: flex;
-  flex-direction: column;
+  transition: width 0.2s;
+  visibility: hidden;
+  background-color: var(--green-hover-color);
+}
+
+.navOverlay.open {
+  visibility:visible;
+  width: 33%;
 }
 
 .navHeader {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  align-items: center;
-  border-bottom: 1px solid var(--dark-color);
-  height: 72px;
-  padding: 0px 32px;
-}
-
-.navHeader button {
-  grid-column: 1;
-  justify-self: start;
-}
-
-.navHeader a {
-  grid-column: 2;
-  justify-self: center;
+  background-color: var(--green-hover-color);
 }
 
 .navOverlayContent {
@@ -249,6 +238,10 @@ NAV SECTION
   align-items: center;
   flex: 1;
   padding: 64px 0px;
+}
+
+.navOverlayContent li {
+    margin-top: 16px;
 }
 .navOverlayContent li:nth-last-of-type(1) {
   margin-top: auto;
@@ -265,8 +258,7 @@ HERO SECTION
   justify-content: center;
   align-items: center;
   color: var(--white-color);
-  min-height: 100vh;
-  overflow: hidden;
+  padding: 144px 46px;
 }
 
 .heroContent {
@@ -275,12 +267,14 @@ HERO SECTION
   gap: 40px;
   text-align: center;
   align-items: center;
-  max-width: 509px;
+  max-width: 533px;
   z-index: 1;
 }
 
 .heroContent h1 {
   font-size: 200px;
+  font-family: FrankRuhlLibre-Light, "Times New Roman", Times, serif;
+  line-height: 0.8;
 }
 
 .verticalLine {
@@ -291,10 +285,11 @@ HERO SECTION
 
 .heroBackground {
   position: absolute;
-  z-index: -1;
+  z-index: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  overflow: hidden;
 }
 
 /*
@@ -306,22 +301,28 @@ info SECTION
 .infoSection {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
-  align-items: center;
+  align-items: stretch;
   border-bottom: 1px solid var(--dark-color);
+  background-color: var(--white-color);
 }
 
 .infoBox {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-rows: 1fr auto auto auto;
   justify-self: center;
-  align-items: center;
   text-align: center;
-  justify-content: space-around;
   min-width: 0;
-  max-width: 464px;
+  width: 100%;
   gap: 36px;
   box-sizing: border-box;
   padding: 64px 28px;
+  max-width: 520px;
+}
+
+.infoHeader{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .dividerLine {
@@ -334,6 +335,10 @@ info SECTION
   aspect-ratio: 3/2;
   border-radius: 16px;
   object-fit: cover;
+}
+
+.infoHeader, .infoBox p{
+  padding: 0px 28px;
 }
 
 .infoImg,
@@ -355,31 +360,36 @@ order SECTION
 }
 
 .orderSection h2 {
-  display: grid;
   justify-self: center;
   align-self: center;
   text-align: center;
   padding: 0px 42px;
 }
 .orderContainer {
-  padding: 32px 0;
-  margin: 0px;
   border-left: 1px solid var(--dark-color);
-}
-.orderList {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  justify-content: center;
-  align-items: center;
-  column-gap: 40px;
-  border-bottom: 1px solid var(--dark-color);
-  margin: 0;
-  padding: 32px 30px 32px 42px;
 }
 
 .orderContainer li:last-of-type {
   border-bottom: none;
 }
+
+.orderList {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 40px;
+  border-bottom: 1px solid var(--dark-color);
+  padding: 72px 30px 72px 42px;
+  margin: 0px;
+}
+
+.orderBox {
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+}
+
+
 /*
 ----------------------------------------
 produce SECTION 
@@ -387,26 +397,36 @@ produce SECTION
 */
 
 .produceSection {
+  background-color: var(--white-color);
   padding: 64px 42px;
 }
 
 .cardContainer {
   display: flex;
-  flex-direction: row;
-  justify-content: start;
   gap: 28px;
   overflow-x: auto;
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
-  padding: 46px 0px;
+  margin-top: 46px;
 }
 
 .cardItem {
-  flex-shrink: 0;
-  padding: 0px;
+  width: 433px;
   margin: 0px;
-  scroll-snap-align: center;
+}
+
+.cardContainer .cardItem {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.cardItem img {
+  display: block;
+  aspect-ratio: 1/1;
+  border-radius: 16px;
+  width: 100%;
+  object-fit: cover;
 }
 
 .cardPreview {
@@ -415,19 +435,27 @@ produce SECTION
 
 .cardInfo {
   display: flex;
-  flex-direction: row;
   align-items: center;
   justify-content: space-between;
+  margin-top: 18px;
 }
 
-.cardItem img {
-  aspect-ratio: 1/1;
-  border-radius: 16px;
-  width: 433px;
-  object-fit: cover;
+.cardAmount{
+  font-size: var(--body-lg);
+  color: var(--grey-color);
+  margin-top: 12px;
+}
+
+.cardInfo h3,.cardInfo p  {
+  font-size: var(--prod-card-title);
+  text-transform: none;
 }
 
 .cardBtn {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1;
   padding: 10px 16px;
   border-radius: 44px;
   box-sizing: border-box;
@@ -436,7 +464,7 @@ produce SECTION
   border: none;
   font-family: Arimo-Regular, Arial, Helvetica, sans-serif;
   font-size: var(--body-text);
-  transition: 0.4s ease-in-out;
+  transition: background-color 0.4s ease-in-out;
   cursor: pointer;
 }
 
@@ -444,12 +472,17 @@ produce SECTION
   background-color: var(--red-hover-color);
 }
 
-.cardItem button {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  z-index: 1;
-}
+
+/******Products page******/ 
+
+/*
+----------------------------------------
+ product SECTION 
+----------------------------------------
+*/
+
+
+
 
 /*
 ----------------------------------------
@@ -459,7 +492,6 @@ footer SECTION
 .footerSection {
   display: flex;
   flex-direction: column;
-  row-gap: 32px;
   padding: 64px 0px 96px 42px;
   background-color: var(--red-default-color);
   color: var(--white-color);
@@ -468,21 +500,22 @@ footer SECTION
 .footerSection h2 {
   font-size: 48px;
   color: var(--white-color);
+  margin-bottom: 34px;
 }
 
 .footerSection h3 {
   font-size: var(--header);
+  margin: 32px 0px 42px 0px;
 }
 
 .footerSection p {
   font-family: FrankRuhlLibre-Light;
   font-size: var(--accent-text);
-  margin: 0px;
+  margin-bottom: 34px;
 }
 
 .dividerFooter {
   background-color: var(--white-color);
-  width: 100%;
   height: 1px;
   border: none;
   margin: 0px;
@@ -491,32 +524,28 @@ footer SECTION
 .newsletterContainer {
   display: grid;
   grid-template-columns: 33%;
-  row-gap: 42px;
 }
 
 .inputForm {
   display: flex;
   flex-direction: column;
+  gap: 16px;
 }
 
-.inputLabel {
-  font-size: var(--body-text);
-}
-
-.fromInput {
-  font-size: var(--body-text);
+.fromInput,.inputBtn {
+  padding: 16px 10px;  
   border: none;
+  font-size: var(--body-text);
+}
+
+.fromInput{
   border-radius: 4px;
-  padding: 16px 10px;
-  margin-bottom: 16px;
 }
 
 .inputBtn {
-  padding: 16px 10px;
-  border: none;
   border-radius: 8px;
   background-color: var(--sky-color);
-  font-size: var(--body-text);
+  margin-top: 8px;
 }
 
 .inputBtn:hover {
@@ -530,60 +559,176 @@ CSS Media Queries layout SECTION
 */
 
 @media only screen and (max-width: 768px) {
-  .navOverlay {
-    top: 0%;
-    left: 0%;
-    height: 0%;
-    width: 100%;
 
-    overflow-y: hidden;
-    transition: 0.2s;
-  }
+/*
+----------------------------------------
+TYPO
+----------------------------------------
+*/  
+
+h2 {
+  font-size: var(--header-mobile);
+}
+
+h3 {
+  font-size: var(--sub-header-mobile);
+}
+
+
+/*
+----------------------------------------
+HEADER AND NAV SECTION 
+----------------------------------------
+*/
+
+.headerSection, .navHeader {
+  padding: 0px 18px;
+}
+
+/*
+----------------------------------------
+NAV SECTION 
+----------------------------------------
+*/
+
+.navOverlay {
+  height: 0;
+  width: 100%;
+  overflow-y: hidden;
+  transition: height 0.2s;
+}
+
+.navOverlay.open {
+  height: 100%;
+  width: 100%;
+}
+
+/*
+----------------------------------------
+HERO SECTION MOBILE
+----------------------------------------
+*/
+.heroSection {
+  padding: 80px 18px;
+}
+
+.heroContent {
+  gap: 32px;
+}
+
+.heroContent h1 {
+  font-size: 75px;
+}
+
+.heroContent p {
+  font-size: var(--header-mobile);
+}
+
+/*
+----------------------------------------
+INFO SECTION MOBILE 
+----------------------------------------
+*/
+
   .infoSection {
     display: flex;
     flex-direction: column;
+    align-items: center;
+  }
+
+  .infoBox {
+    padding: 64px 18px;
   }
 
   .dividerLine {
-    width: 100%;
+    width: auto;
     height: 1px;
+    margin: 0 18px;
+    align-self: stretch;
   }
 
+  .infoImg {
+    aspect-ratio: 1/1;
+}
+
+/*
+----------------------------------------
+ORDER SECTION MOBILE 
+----------------------------------------
+*/
+
   .orderSection {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    justify-content: start;
+    grid-template-columns: 1fr;
   }
 
   .orderContainer {
-    padding: 32px 0;
-    margin: 0px;
     border-top: 1px solid var(--dark-color);
     border-left: none;
   }
 
   .orderSection h2 {
-    display: grid;
     justify-self: start;
-    align-self: self-start;
     text-align: start;
-    padding: 0px 42px;
+    padding: 64px 18px;
   }
 
   .orderList {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    column-gap: 40px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 40px 16px;
   }
 
+/*
+----------------------------------------
+PRODUCE SECTION MOBILE 
+----------------------------------------
+*/
+.produceSection {
+  padding: 64px 18px;
+}
+
+.cardContainer {
+  gap: 12px;
+}
+
+.cardItem {
+  width: 270px;
+}
+
+.cardItem img {
+  aspect-ratio: 4/5;
+}
+
+.cardInfo h3,.cardInfo p  {
+  font-size: var(--prod-card-title-mobile);
+}
+
+.cardAmount{
+  font-size: var(--body-lg-mobile);
+}
+  
+/*
+----------------------------------------
+FOOTER SECTION MOBILE 
+----------------------------------------
+*/
+
   .footerSection {
-    display: flex;
-    flex-direction: column;
-    row-gap: 32px;
     padding: 64px 18px;
   }
+
+  .footerSection h3 {
+  font-size: var(--header-mobile);
+
+}
+
+.footerSection p {
+  font-size: var(--accent-text-mobile);
+}
+
+.fromInput,.inputBtn {
+  font-size: var(--body-text-mobile);
+}
 
   .newsletterContainer {
     grid-template-columns: 100%;
