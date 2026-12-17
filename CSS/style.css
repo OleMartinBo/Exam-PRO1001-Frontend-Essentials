@@ -412,11 +412,11 @@ produce SECTION
 }
 
 .cardItem {
-  width: 433px;
   margin: 0px;
 }
 
 .cardContainer .cardItem {
+  width: 433px;
   flex-shrink: 0;
   scroll-snap-align: start;
 }
@@ -490,7 +490,7 @@ produce SECTION
   margin-bottom: 24px;
 }
 
-.productSection p{
+.productInfo{
   width: 50%;
   margin-bottom: 46px;
 }
@@ -505,8 +505,37 @@ produce SECTION
   width: auto;
 }
 
+/*
+----------------------------------------
+ partner SECTION 
+----------------------------------------
+*/
+.partnerSection{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  border-top: 1px solid var(--dark-color) ;
+}
 
 
+.partnerSection h2{
+  align-self: center;
+  text-align: center;
+  padding: 0px 42px;
+}
+
+.mapContainer{
+  align-self: center;
+  padding: 64px;
+  border-left: 1px solid var(--dark-color) ;
+}
+
+.mapContainer iframe{
+  display: block;
+  border: none;
+  width:100%;
+  height:401px;
+  border:0; 
+}
 /*
 ----------------------------------------
 footer SECTION 
@@ -715,11 +744,8 @@ PRODUCE SECTION MOBILE
   padding: 64px 18px;
 }
 
-.cardContainer {
+.cardContainer .cardItem  {
   gap: 12px;
-}
-
-.cardItem {
   width: 270px;
 }
 
@@ -749,12 +775,32 @@ produce page SECTION MOBILE
   margin-bottom: 24px;
 }
 
-.productSection p{
+.productInfo{
   width: 100%;
 }
 
 .produceContainer .cardItem img {
   aspect-ratio: 3/2;
+}
+
+/*
+----------------------------------------
+ partner SECTION 
+----------------------------------------
+*/
+.partnerSection{
+  grid-template-columns: 1fr;
+  padding: 48px 0px 48px 0px;
+}
+
+
+.partnerSection h2{
+  padding: 0px 42px;
+}
+
+.mapContainer{
+  padding: 24px 18px;
+  border-left: none ;
 }
   
 /*
