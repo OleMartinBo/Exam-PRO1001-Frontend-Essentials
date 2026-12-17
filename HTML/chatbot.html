@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="/CSS/style.css">
     <title>Chatbot</title>
 </head>
-<body>
+<body class="chatPage">
 
     <!--
     Header
@@ -48,7 +48,34 @@
         
     </nav>
 
+    <main class="chatSection">
+
+        <div class="chatWindow">
+            <div class="chatLog">
+
+                <div class="aiMessage">
+                    <p class="logoNav">FRAM</p>
+                    <div class="aiResponse">
+                        <div class="chatDots"></div>
+                        <div class="chatDots"></div>
+                        <div class="chatDots"></div>
+                    </div>
+                    <p class="aiResponse">What can I help you with today?</p>
+                </div>
+
+                <p class="userInput">Can you help with this?</p>
+
+            </div>
+            <form class="chatForm">
+                <textarea class="chatInput" id="textFiled" name="textFiled" placeholder="Start conversation" aria-label="Your message" required></textarea>
+                <button class="inputBtn" type="submit" aria-label="send message">&uarr;</button>
+            </form>
+
+        </div>
+
+        <img class="heroBackground" src="/Images/hero.png" alt="landscape image of mountains">
     
+    </main>
 
     <script src="/JavaScript/index.js" defer></script>
     

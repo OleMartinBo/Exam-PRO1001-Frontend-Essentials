@@ -544,7 +544,116 @@ produce SECTION
  Chat SECTION 
 ----------------------------------------
 */
+.chatPage{
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+.chatSection {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--white-color);
+  padding: 144px 46px;
+  overflow: hidden;
+}
 
+.chatWindow {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px 24px;
+  width: 100%;
+  max-width: 664px;
+  height: 100%;
+  max-height: 720px;
+  box-sizing: border-box;
+  border-radius: 24px;
+  z-index: 1;
+  background-color: var(--white-color);
+  color: var(--dark-color);
+}
+
+.chatLog{
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+  margin-top: auto;
+  overflow-y: auto;
+}
+.chatLog .logoNav{
+  font-size: var(--body-text);
+}
+
+.userInput{
+  display: flex;
+  justify-content: end;
+  padding: 12px 12px;
+  border-radius: 24px;
+  background-color: var(--sky-color);
+}
+
+.aiResponse{
+  display: flex;
+  flex-direction: row;
+  gap: 3px;
+  padding: 12px 18px;
+  border-radius: 24px;
+  background-color: var(--cream-color);
+}
+.chatDots{
+  width: 10px;
+  height: 10px;
+  border-radius: 20px;
+  background-color: var(--dark-color);
+}
+.aiMessage{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.chatBuble{
+
+}
+
+.chatDots{}
+
+.chatForm{
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.chatInput{
+  flex: 1;
+  box-sizing: border-box;
+  height: 122px;
+  border-radius: 12px;
+  padding: 12px 12px;
+  resize: none;
+  border: none;
+  font-family: inherit;
+  background-color: var(--sky-color);
+}
+
+.chatForm .inputBtn{
+  background-color: var(--red-default-color);
+  color: var(--white-color);
+  padding:13px 26px;
+  border-radius: 16px;
+  margin: 0;
+}
+
+.chatForm .inputBtn:hover{
+  background-color: var(--red-hover-color);
+}
+
+.chatSection .heroBackground {
+  filter: blur(10px) brightness(0.75);
+  transform: scale(1.02);
+}
 /*
 ----------------------------------------
 footer SECTION 
@@ -809,6 +918,22 @@ produce page SECTION MOBILE
 .mapContainer{
   padding: 24px 18px;
   border-left: none ;
+}
+
+.chatSection {
+  padding: 0px;
+
+}
+
+.chatWindow {
+  padding: 24px 18px;
+  max-width: none;
+  max-height: none;
+  border-radius: 0px;
+}
+
+.chatSection .heroBackground {
+  display: none;
 }
 
 /*
