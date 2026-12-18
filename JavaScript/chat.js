@@ -1,4 +1,4 @@
-// DOM
+// DOM elements
 const chatLog = document.getElementById("chatLog");
 const userInput = document.getElementById("userInput");
 const sendBtn = document.getElementById("sendBtn");
@@ -13,7 +13,7 @@ sendBtn.addEventListener("click", sendMessage);
 // Array to store the conversation
 const messages = [];
 
-// Handles the message sent in the chat
+// Handles the message user sends in the chat
 function sendMessage() {
 
     const message = userInput.value.trim();
@@ -30,15 +30,13 @@ function sendMessage() {
 
     showUserMessages(message)
     userInput.value = "";
-    console.log(message);
 
     getResponse()
 }
 
-// Handles and creates a new HTML element for the user message
+// Function to create and display the user message
 function showUserMessages (message) {
 
-    // Creates a new HTML element, add the css and message
     const userMessage = document.createElement("p");
 
     userMessage.classList.add("userConversation");
@@ -48,7 +46,7 @@ function showUserMessages (message) {
     chatLog.appendChild(userMessage)
 }
 
-// Handles and creates a new HTML element for the ai response
+// Function to create and display the ai response
 function showAiResponse(answer) {
 
     const aiResponse = document.createElement("div");
@@ -64,10 +62,10 @@ function showAiResponse(answer) {
     return chatLog.appendChild(aiResponse)
 }
 
-// OpenAI integration
+// Function to integrate OpenAI API and send the message
 async function getResponse () {
 
-    //The loading state before an answer, creates temp dots with animation 
+    // The loading state before an answer with the animated loading dots
     const loading = showAiResponse("");
 
     loading.querySelector(".greetMessage").innerHTML = `
@@ -75,7 +73,7 @@ async function getResponse () {
         <span class="messageLoading"></span>
         <span class="messageLoading"></span>`;
 
-    //Disables the send btn while waiting for a response
+    // Disables the send btn while waiting for a response
     sendBtn.disabled = true;
     btnIcon.classList.replace("fa-arrow-up", "fa-x");
 
@@ -98,8 +96,6 @@ async function getResponse () {
         }
 
         const data = await response.json();
-        console.log(data);
-
         const answer = data.choices[0].message.content;
 
         messages.push({
@@ -110,8 +106,6 @@ async function getResponse () {
         showAiResponse(answer)
     }
     catch (error) {
-        console.log(error)
-
         // Error message feedback in the chat window
         const errorMessage =document.createElement("p");
 
@@ -123,10 +117,9 @@ async function getResponse () {
     }
     finally {
 
-        //Removes the loading state, enables the send btn, and back to arrow
+        // Removes the loading state, enables the send btn and back to arrow indicator
         loading.remove()
         sendBtn.disabled = false;
         btnIcon.classList.replace("fa-x", "fa-arrow-up");
-
     }
 }
