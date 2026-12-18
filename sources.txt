@@ -53,6 +53,14 @@ onf.qybele (No link)
 Create Working Chatbot in HTML CSS & JavaScript
 https://www.geeksforgeeks.org/javascript/create-working-chatbot-in-html-css-javascript/
 
+CSS Animations
+https://www.w3schools.com/css/css3_animations.asp
+
+CSS Animation Properties
+https://www.w3schools.com/css/css3_animations_properties.asp
+
+How to Create a Dot loading Animation using HTML and CSS?
+https://www.geeksforgeeks.org/web-templates/how-to-create-a-dot-loading-animation-using-html-and-css/
 
 -----------------------------------------------------------------------------------
 Unused sources:
