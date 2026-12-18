@@ -47,6 +47,12 @@ https://www.w3schools.com/jsref/jsref_foreach.asp
 HTML DOM Element classList
 https://www.w3schools.com/jsref/prop_element_classlist.asp
 
+Module 7 ~ 7.7 Integrating AI with Web Applications
+onf.qybele (No link)
+
+Create Working Chatbot in HTML CSS & JavaScript
+https://www.geeksforgeeks.org/javascript/create-working-chatbot-in-html-css-javascript/
+
 
 -----------------------------------------------------------------------------------
 Unused sources:
