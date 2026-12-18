@@ -2,9 +2,10 @@
 const chatLog = document.getElementById("chatLog");
 const userInput = document.getElementById("userInput");
 const sendBtn = document.getElementById("sendBtn");
+const btnIcon = sendBtn.querySelector("i");
 
 // OpenAI API key
-const API_KEY = "ADD HERE";
+const API_KEY = "API_KEY_HERE";
 
 // Event listener for the chat button
 sendBtn.addEventListener("click", sendMessage);
@@ -60,11 +61,23 @@ function showAiResponse(answer) {
     
     aiResponse.querySelector(".greetMessage").textContent = answer
     
-    chatLog.appendChild(aiResponse)
+    return chatLog.appendChild(aiResponse)
 }
 
 // OpenAI integration
 async function getResponse () {
+
+    //The loading state before an answer, creates temp dots with animation 
+    const loading = showAiResponse("");
+
+    loading.querySelector(".greetMessage").innerHTML = `
+        <span class="messageLoading"></span>
+        <span class="messageLoading"></span>
+        <span class="messageLoading"></span>`;
+
+    //Disables the send btn while waiting for a response
+    sendBtn.disabled = true;
+    btnIcon.classList.replace("fa-arrow-up", "fa-x");
 
     try {
         const response = await fetch("https://api.openai.com/v1/chat/completions",{
@@ -80,7 +93,8 @@ async function getResponse () {
         });
 
         if (!response.ok) {
-            throw new Error("HTTP Error " + response.status)
+            const error = await response.json();
+            throw new Error(error.error.message);
         }
 
         const data = await response.json();
@@ -97,5 +111,22 @@ async function getResponse () {
     }
     catch (error) {
         console.log(error)
+
+        // Error message feedback in the chat window
+        const errorMessage =document.createElement("p");
+
+        errorMessage.classList.add("errorMessage");
+        errorMessage.textContent = "Failed to connect. Wait and try again later.";
+
+        chatLog.appendChild(errorMessage);
+
+    }
+    finally {
+
+        //Removes the loading state, enables the send btn, and back to arrow
+        loading.remove()
+        sendBtn.disabled = false;
+        btnIcon.classList.replace("fa-x", "fa-arrow-up");
+
     }
 }

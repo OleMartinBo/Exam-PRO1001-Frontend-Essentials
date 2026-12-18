@@ -625,6 +625,7 @@ produce SECTION
   resize: none;
   border: none;
   font-family: inherit;
+  font-size: var(--body-text);
   background-color: var(--sky-color);
 }
 
