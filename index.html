@@ -11,9 +11,7 @@
 </head>
 <body>
 
-    <!--
-    Header
-    -->
+    <!--Header-->
     <header class="headerSection">
 
         <button id="navBtnOpen">
@@ -28,9 +26,7 @@
 
     </header>
 
-    <!--
-    Navbar
-    -->
+    <!--Navbar-->
     <nav id="navMenu" class="navOverlay">
         
         <div class="navHeader">
@@ -38,10 +34,8 @@
                 <!--Note! Unicode for the icon. HTML=&#9776; JS=\u2630-->
                 <span class="navIcon">X</span>
             </button>
-
             <a class="logoNav" href="/index.html">FRAM</a>
         </div>
-
 
         <ul class="navOverlayContent">
             <li><a class="navLinks" href="/HTML/product.html">Products</a></li>
@@ -51,9 +45,7 @@
         
     </nav>
 
-    <!--
-    Main sections for home page
-    -->
+    <!--Main sections for the landing page-->
     <main>
 
         <!--First section with image, company name, and slogan-->
@@ -63,8 +55,7 @@
                 <div class="verticalLine"></div>
                 <p class="heroText">home delivery from your local farms</p>
             </div>
-
-            <img class="heroBackground" src="/Images/hero.webp" alt="landscape image of mountains">
+            <img class="heroBackground" src="/Images/hero.webp" fetchpriority="high" alt="landscape image of mountains">
         </section>
 
         <!--Second section with two columns representing seasonal selection and Q&A-->
@@ -72,15 +63,12 @@
 
              <!--Article is used as these are two self contained containers, like a info post on the page -->
             <article class="infoBox">
-
                 <div  class="infoHeader">
                     <h2>shop our seasonal selection</h2>
                     <p class="infoText">Updated every week</p>
                 </div>
 
-                
                 <img class="infoImg" src="/Images/vegetables.webp" loading="lazy" alt="Image of various vegetables">
-                
                 <p class="infoText">New produce is added continuously as time goes by and the season change.</p>
                 <a class="linkBtn" href="/HTML/product.html">Browse our selection</a>
             </article>
@@ -92,18 +80,16 @@
                     <h2>ask us about anything</h2>
                     <p class="infoText">All your questions answered</p>
                 </div>
+
                 <img class="infoImg" src="/Images/field.webp" loading="lazy" alt="Image of a man pointing his finger out towards the filed where produce is grown">
-               
-                <p class="infoText">New produce is added continuously as time goes by and the season change.</p>
-                <a class="linkBtn" href="/HTML/product.html">Browse our selection</a>
+                <p class="infoText">Our chatbot is updated on the latest products and answers your questions!</p>
+                <a class="linkBtn" href="/HTML/chatbot.html">Ask our chatbot!</a>
             </article>
 
         </section>
 
         <!--Third section describing how the it works -->
         <section class="orderSection">
-
-            <!--Used h2 alone without container for now, no tag found fitting the section-->
             <h2>This is how it works</h2>
             
             <!--Used ol tag as this is ordered list containing step how the process works-->
@@ -117,7 +103,6 @@
                         </p>
                         <a class="linkProd" href="/HTML/product.html">See our stock here</a>
                     </div>
-
                 </li>
                 <li class="orderList">
                     <h3>this is how it works</h3>
@@ -140,20 +125,16 @@
                     </p>
                 </li>
             </ol>
-
         </section>
 
         <!--Last section with a carousel with the popular produce -->
         <section class="produceSection">
-            
             <h2>popular produce</h2>
 
             <!--Used ul tag as this is a unordered list containing products, no need to have the right order-->
-
             <ul id="prodContainer" class="cardContainer">
                 <!--Products now created in JS from JSON product list-->        
             </ul>
-
         </section>
 
     </main>

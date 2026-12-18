@@ -730,6 +730,10 @@ li {
     width: 100%;
   }
 
+  .navLinks{
+    font-size: var(--header-mobile);
+  }
+
   /*HERO SECTION MOBILE*/
   .heroSection {
     padding: 80px 18px;
@@ -850,6 +854,7 @@ li {
     border-left: none;
   }
 
+/*****CHAT PAGE MOBILE******/
   .chatSection {
     padding: 0px;
   }
