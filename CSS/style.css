@@ -1,9 +1,4 @@
-/*
-----------------------------------------
-Colors and text global scope
-----------------------------------------
-*/
-
+/*Colors and text global scope*/
 :root {
   /*Colors BTNs*/
   --green-hover-color: #008f51;
@@ -34,11 +29,7 @@ Colors and text global scope
   --body-lg-mobile: 18px;
   --prod-card-title-mobile: 20px;
 }
-/*
-----------------------------------------
-Font faces
-----------------------------------------
-*/
+/*Font faces*/
 @font-face {
   font-family: FrankRuhlLibre-Light;
   src: url(/Fonts/Frank_Ruhl_Libre/FrankRuhlLibre-VariableFont_wght.ttf);
@@ -51,12 +42,7 @@ Font faces
   font-display: swap;
 }
 
-/*
-----------------------------------------
-Global Styling desktop
-----------------------------------------
-*/
-
+/*Global Styling desktop*/
 body {
   background-color: var(--cream-color);
   margin: 0;
@@ -95,17 +81,20 @@ body {
   text-decoration: underline;
 }
 
-h1,h2,h3 {
+h1,
+h2,
+h3 {
   margin: 0;
   font-weight: 400;
 }
 
-h1,h2 {
+h1,
+h2 {
   font-size: var(--header);
-
 }
 
-h2, h3 {
+h2,
+h3 {
   text-transform: uppercase;
 }
 
@@ -143,7 +132,8 @@ p {
   background-color: var(--red-hover-color);
 }
 
-ul,ol {
+ul,
+ol {
   margin: 0;
   padding: 0px;
 }
@@ -158,12 +148,9 @@ li {
   text-decoration: none;
 }
 
-/*
-----------------------------------------
-HEADER SECTION 
-----------------------------------------
-*/
-.headerSection, .navHeader {
+/*HEADER SECTION*/
+.headerSection,
+.navHeader {
   position: sticky;
   top: 0;
   display: grid;
@@ -176,12 +163,14 @@ HEADER SECTION
   background-color: var(--cream-color);
 }
 
-.headerSection button, .navHeader button {
+.headerSection button,
+.navHeader button {
   grid-column: 1;
   justify-self: start;
 }
 
-.headerSection .logoNav, .navHeader .logoNav {
+.headerSection .logoNav,
+.navHeader .logoNav {
   grid-column: 2;
   justify-self: center;
 }
@@ -197,12 +186,7 @@ HEADER SECTION
   background-color: var(--green-hover-color);
 }
 
-/*
-----------------------------------------
-NAV SECTION 
-----------------------------------------
-*/
-
+/*NAV SECTION */
 #navBtnOpen,
 #navBtnClose {
   border: none;
@@ -226,7 +210,7 @@ NAV SECTION
 }
 
 .navOverlay.open {
-  visibility:visible;
+  visibility: visible;
   width: 33%;
 }
 
@@ -243,17 +227,13 @@ NAV SECTION
 }
 
 .navOverlayContent li {
-    margin-top: 16px;
+  margin-top: 16px;
 }
 .navOverlayContent li:nth-last-of-type(1) {
   margin-top: auto;
 }
 
-/*
-----------------------------------------
-HERO SECTION 
-----------------------------------------
-*/
+/*HERO SECTION*/
 .heroSection {
   position: relative;
   display: flex;
@@ -294,12 +274,7 @@ HERO SECTION
   overflow: hidden;
 }
 
-/*
-----------------------------------------
-info SECTION 
-----------------------------------------
-*/
-
+/*INFORMATION SECTION*/
 .infoSection {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
@@ -321,7 +296,7 @@ info SECTION
   max-width: 520px;
 }
 
-.infoHeader{
+.infoHeader {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -339,7 +314,8 @@ info SECTION
   object-fit: cover;
 }
 
-.infoHeader, .infoBox p{
+.infoHeader,
+.infoBox p {
   padding: 0px 28px;
 }
 
@@ -349,11 +325,7 @@ info SECTION
   box-sizing: border-box;
 }
 
-/*
-----------------------------------------
-order SECTION 
-----------------------------------------
-*/
+/*ORDER SECTION*/
 .orderSection {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -391,13 +363,7 @@ order SECTION
   gap: 29px;
 }
 
-
-/*
-----------------------------------------
-produce SECTION 
-----------------------------------------
-*/
-
+/*PRODUCE SECTION */
 .produceSection {
   background-color: var(--white-color);
   padding: 64px 42px;
@@ -442,13 +408,14 @@ produce SECTION
   margin-top: 18px;
 }
 
-.cardAmount{
+.cardAmount {
   font-size: var(--body-lg);
   color: var(--grey-color);
   margin-top: 12px;
 }
 
-.cardInfo h3,.cardInfo p  {
+.cardInfo h3,
+.cardInfo p {
   font-size: var(--prod-card-title);
   text-transform: none;
 }
@@ -474,30 +441,25 @@ produce SECTION
   background-color: var(--red-hover-color);
 }
 
+/******PRODUCTS PAGE******/
+/*PRODUCE SECTION SECOND PAGE*/
 
-/******Products page******/ 
-
-/*
-----------------------------------------
- product SECTION 
-----------------------------------------
-*/
-
-.productSection{
+.productSection {
   padding: 64px 42px;
+  min-height: 100vh;
 }
 
-.productSection h1{
+.productSection h1 {
   text-transform: uppercase;
   margin-bottom: 24px;
 }
 
-.productInfo{
+.productInfo {
   width: 50%;
   margin-bottom: 46px;
 }
 
-.produceContainer{
+.produceContainer {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 28px;
@@ -507,46 +469,36 @@ produce SECTION
   width: auto;
 }
 
-/*
-----------------------------------------
- partner SECTION 
-----------------------------------------
-*/
-.partnerSection{
+/*PARTNER SECTION*/
+.partnerSection {
   display: grid;
   grid-template-columns: 1fr 2fr;
-  border-top: 1px solid var(--dark-color) ;
+  border-top: 1px solid var(--dark-color);
 }
 
-
-.partnerSection h2{
+.partnerSection h2 {
   align-self: center;
   text-align: center;
   padding: 0px 42px;
 }
 
-.mapContainer{
+.mapContainer {
   align-self: center;
   padding: 64px;
-  border-left: 1px solid var(--dark-color) ;
+  border-left: 1px solid var(--dark-color);
 }
 
-.mapContainer iframe{
+.mapContainer iframe {
   display: block;
   border: none;
-  width:100%;
-  height:401px;
-  border:0; 
+  width: 100%;
+  height: 401px;
+  border: 0;
 }
 
-/******Chat page******/ 
-
-/*
-----------------------------------------
- Chat SECTION 
-----------------------------------------
-*/
-.chatPage{
+/******CHAT PAGE******/
+/*CHAT SECTION*/
+.chatPage {
   height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr;
@@ -577,7 +529,7 @@ produce SECTION
   color: var(--dark-color);
 }
 
-#chatLog{
+#chatLog {
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -586,17 +538,17 @@ produce SECTION
 }
 
 .greetContainer {
-    display: flex;
-    align-self: flex-start;
-    align-items: center;
-    gap: 14px;
-} 
+  display: flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 14px;
+}
 
-.greetContainer .logoNav{
+.greetContainer .logoNav {
   font-size: var(--body-text);
 }
 
-.greetMessage{
+.greetMessage {
   display: flex;
   flex-direction: row;
   gap: 3px;
@@ -605,20 +557,20 @@ produce SECTION
   background-color: var(--cream-color);
 }
 
-.userConversation{
+.userConversation {
   align-self: flex-end;
   padding: 12px 18px;
   border-radius: 24px;
   background-color: var(--sky-color);
 }
 
-.inputContainer{
+.inputContainer {
   display: flex;
   align-items: flex-end;
   gap: 16px;
 }
 
-#userInput{
+#userInput {
   flex: 1;
   box-sizing: border-box;
   height: 122px;
@@ -631,15 +583,15 @@ produce SECTION
   background-color: var(--sky-color);
 }
 
-#sendBtn{
+#sendBtn {
   background-color: var(--red-default-color);
   color: var(--white-color);
-  padding:13px 26px;
+  padding: 13px 26px;
   border-radius: 16px;
   margin: 0;
 }
 
-#sendBtn:hover{
+#sendBtn:hover {
   background-color: var(--red-hover-color);
 }
 
@@ -648,15 +600,15 @@ produce SECTION
   transform: scale(1.02);
 }
 
-.messageLoading{
+.messageLoading {
   width: 10px;
   height: 10px;
   border-radius: 50%;
   background-color: var(--sky-color);
-  animation: loadingDots 1.0s ease-in-out infinite;
+  animation: loadingDots 1s ease-in-out infinite;
 }
 .messageLoading:nth-child(1) {
-  animation-delay: 0.0s;
+  animation-delay: 0s;
 }
 
 .messageLoading:nth-child(2) {
@@ -667,12 +619,16 @@ produce SECTION
   animation-delay: 0.6s;
 }
 
-@keyframes loadingDots{
-  0% {background-color: var(--dark-color);}
-  100% {background-color: var(--sky-color);}
+@keyframes loadingDots {
+  0% {
+    background-color: var(--dark-color);
+  }
+  100% {
+    background-color: var(--sky-color);
+  }
 }
 
-.errorMessage{
+.errorMessage {
   padding: 10px 10px;
   border-radius: 4px;
   border: 1px solid var(--red-default-color);
@@ -680,12 +636,7 @@ produce SECTION
   text-align: center;
 }
 
-
-/*
-----------------------------------------
-footer SECTION 
-----------------------------------------
-*/
+/*FOOTER SECTION FOR ALL PAGES*/
 .footerSection {
   display: flex;
   flex-direction: column;
@@ -729,13 +680,14 @@ footer SECTION
   gap: 16px;
 }
 
-.fromInput,.inputBtn {
-  padding: 16px 10px;  
+.fromInput,
+.inputBtn {
+  padding: 16px 10px;
   border: none;
   font-size: var(--body-text);
 }
 
-.fromInput{
+.fromInput {
   border-radius: 4px;
 }
 
@@ -749,84 +701,53 @@ footer SECTION
   background-color: var(--cream-color);
 }
 
-/*
-----------------------------------------
-CSS Media Queries layout SECTION 
-----------------------------------------
-*/
-
+/*****CSS Media Queries mobile layout SECTION*******/
 @media only screen and (max-width: 768px) {
+  /*TYPOGRAPHY MOBILE*/
+  h2 {
+    font-size: var(--header-mobile);
+  }
 
-/*
-----------------------------------------
-TYPO
-----------------------------------------
-*/  
+  h3 {
+    font-size: var(--sub-header-mobile);
+  }
 
-h2 {
-  font-size: var(--header-mobile);
-}
+  /*HEADER AND NAV SECTION MOBILE*/
+  .headerSection,
+  .navHeader {
+    padding: 0px 18px;
+  }
 
-h3 {
-  font-size: var(--sub-header-mobile);
-}
+  .navOverlay {
+    height: 0;
+    width: 100%;
+    overflow-y: hidden;
+    transition: height 0.2s;
+  }
 
+  .navOverlay.open {
+    height: 100%;
+    width: 100%;
+  }
 
-/*
-----------------------------------------
-HEADER AND NAV SECTION 
-----------------------------------------
-*/
+  /*HERO SECTION MOBILE*/
+  .heroSection {
+    padding: 80px 18px;
+  }
 
-.headerSection, .navHeader {
-  padding: 0px 18px;
-}
+  .heroContent {
+    gap: 32px;
+  }
 
-/*
-----------------------------------------
-NAV SECTION 
-----------------------------------------
-*/
+  .heroContent h1 {
+    font-size: 75px;
+  }
 
-.navOverlay {
-  height: 0;
-  width: 100%;
-  overflow-y: hidden;
-  transition: height 0.2s;
-}
+  .heroContent p {
+    font-size: var(--header-mobile);
+  }
 
-.navOverlay.open {
-  height: 100%;
-  width: 100%;
-}
-
-/*
-----------------------------------------
-HERO SECTION MOBILE
-----------------------------------------
-*/
-.heroSection {
-  padding: 80px 18px;
-}
-
-.heroContent {
-  gap: 32px;
-}
-
-.heroContent h1 {
-  font-size: 75px;
-}
-
-.heroContent p {
-  font-size: var(--header-mobile);
-}
-
-/*
-----------------------------------------
-INFO SECTION MOBILE 
-----------------------------------------
-*/
-
+  /*INFORMATION SECTION MOBILE*/
   .infoSection {
     display: flex;
     flex-direction: column;
@@ -846,14 +767,9 @@ INFO SECTION MOBILE
 
   .infoImg {
     aspect-ratio: 1/1;
-}
+  }
 
-/*
-----------------------------------------
-ORDER SECTION MOBILE 
-----------------------------------------
-*/
-
+  /*ORDER SECTION MOBILE*/
   .orderSection {
     grid-template-columns: 1fr;
   }
@@ -875,115 +791,97 @@ ORDER SECTION MOBILE
     padding: 40px 16px;
   }
 
-/*
-----------------------------------------
-PRODUCE SECTION MOBILE 
-----------------------------------------
-*/
+  /*PRODUCE SECTION MOBILE*/
+  .productSection {
+    padding: 64px 18px;
+  }
 
-.productSection{
-  padding: 64px 18px;
-}
+  .produceSection {
+    padding: 64px 18px;
+  }
 
-.produceSection {
-  padding: 64px 18px;
-}
+  .cardContainer .cardItem {
+    gap: 12px;
+    width: 270px;
+  }
 
-.cardContainer .cardItem  {
-  gap: 12px;
-  width: 270px;
-}
+  .cardItem img {
+    aspect-ratio: 4/5;
+  }
 
-.cardItem img {
-  aspect-ratio: 4/5;
-}
+  .cardInfo h3,
+  .cardInfo p {
+    font-size: var(--prod-card-title-mobile);
+  }
 
-.cardInfo h3,.cardInfo p  {
-  font-size: var(--prod-card-title-mobile);
-}
+  .cardAmount {
+    font-size: var(--body-lg-mobile);
+  }
 
-.cardAmount{
-  font-size: var(--body-lg-mobile);
-}
+  /******PRODUCE PAGE MOBILE******/
+  .produceContainer {
+    grid-template-columns: 1fr;
+  }
 
-/*
-----------------------------------------
-produce page SECTION MOBILE 
-----------------------------------------
-*/
+  .productSection h1 {
+    margin-bottom: 24px;
+  }
 
-.produceContainer{
-  grid-template-columns: 1fr;
-}
+  .productInfo {
+    width: 100%;
+  }
 
-.productSection h1{
-  margin-bottom: 24px;
-}
+  .produceContainer .cardItem img {
+    aspect-ratio: 3/2;
+  }
 
-.productInfo {
-  width: 100%;
-}
+  /*PARTNER SECTION MOBILE*/
+  .partnerSection {
+    grid-template-columns: 1fr;
+    padding: 48px 0px 48px 0px;
+  }
 
-.produceContainer .cardItem img {
-  aspect-ratio: 3/2;
-}
+  .partnerSection h2 {
+    padding: 0px 42px;
+  }
 
-/*
-----------------------------------------
- partner SECTION mobile
-----------------------------------------
-*/
-.partnerSection{
-  grid-template-columns: 1fr;
-  padding: 48px 0px 48px 0px;
-}
+  .mapContainer {
+    padding: 24px 18px;
+    border-left: none;
+  }
 
-.partnerSection h2{
-  padding: 0px 42px;
-}
+  .chatSection {
+    padding: 0px;
+  }
 
-.mapContainer{
-  padding: 24px 18px;
-  border-left: none ;
-}
+  .chatWindow {
+    padding: 24px 18px;
+    max-width: none;
+    max-height: none;
+    border-radius: 0px;
+  }
 
-.chatSection {
-  padding: 0px;
+  .chatSection .heroBackground {
+    display: none;
+  }
 
-}
-
-.chatWindow {
-  padding: 24px 18px;
-  max-width: none;
-  max-height: none;
-  border-radius: 0px;
-}
-
-.chatSection .heroBackground {
-  display: none;
-}
-
-/*
-----------------------------------------
-FOOTER SECTION MOBILE 
-----------------------------------------
-*/
-
+  /*FOOTER SECTION MOBILE*/
   .footerSection {
     padding: 64px 18px;
   }
 
   .footerSection h3 {
-  font-size: var(--header-mobile);
-}
+    font-size: var(--header-mobile);
+  }
 
-.footerSection p {
-  font-size: var(--accent-text-mobile);
-}
+  .footerSection p {
+    font-size: var(--accent-text-mobile);
+  }
 
-.fromInput,.inputBtn {
-  font-size: var(--body-text-mobile);
-}
+  .fromInput,
+  .inputBtn {
+    font-size: var(--body-text-mobile);
+  }
 
   .newsletterContainer {
     grid-template-columns: 100%;
