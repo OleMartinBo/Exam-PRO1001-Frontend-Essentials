@@ -34,7 +34,7 @@ function sendMessage() {
     getResponse()
 }
 
-// Creates a new HTML element for the user message
+// Handles and creates a new HTML element for the user message
 function showUserMessages (message) {
 
     // Creates a new HTML element, add the css and message
@@ -45,6 +45,22 @@ function showUserMessages (message) {
 
     // Adds the message to the chat log 
     chatLog.appendChild(userMessage)
+}
+
+// Handles and creates a new HTML element for the ai response
+function showAiResponse(answer) {
+
+    const aiResponse = document.createElement("div");
+
+    aiResponse.classList.add("greetContainer");
+
+    aiResponse.innerHTML = `
+        <p class="logoNav">FRAM</p>
+        <p class="greetMessage"></p>`;
+    
+    aiResponse.querySelector(".greetMessage").textContent = answer
+    
+    chatLog.appendChild(aiResponse)
 }
 
 // OpenAI integration
@@ -69,6 +85,15 @@ async function getResponse () {
 
         const data = await response.json();
         console.log(data);
+
+        const answer = data.choices[0].message.content;
+
+        messages.push({
+            role: "assistant",
+            content: answer
+        });
+
+        showAiResponse(answer)
     }
     catch (error) {
         console.log(error)
