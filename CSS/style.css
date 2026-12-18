@@ -42,11 +42,13 @@ Font faces
 @font-face {
   font-family: FrankRuhlLibre-Light;
   src: url(/Fonts/Frank_Ruhl_Libre/FrankRuhlLibre-VariableFont_wght.ttf);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Arimo-Regular;
   src: url(/Fonts/Arimo/static/Arimo-Regular.ttf);
+  font-display: swap;
 }
 
 /*
@@ -928,7 +930,7 @@ produce page SECTION MOBILE
 
 /*
 ----------------------------------------
- partner SECTION 
+ partner SECTION mobile
 ----------------------------------------
 */
 .partnerSection{
@@ -973,7 +975,6 @@ FOOTER SECTION MOBILE
 
   .footerSection h3 {
   font-size: var(--header-mobile);
-
 }
 
 .footerSection p {
