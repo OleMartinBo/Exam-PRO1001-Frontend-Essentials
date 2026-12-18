@@ -575,26 +575,26 @@ produce SECTION
   color: var(--dark-color);
 }
 
-.chatLog{
+#chatLog{
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   gap: 14px;
   margin-top: auto;
   overflow-y: auto;
 }
-.chatLog .logoNav{
+
+.greetContainer {
+    display: flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: 14px;
+} 
+
+.greetContainer .logoNav{
   font-size: var(--body-text);
 }
 
-.userInput{
-  display: flex;
-  justify-content: end;
-  padding: 12px 12px;
-  border-radius: 24px;
-  background-color: var(--sky-color);
-}
-
-.aiResponse{
+.greetMessage{
   display: flex;
   flex-direction: row;
   gap: 3px;
@@ -602,31 +602,21 @@ produce SECTION
   border-radius: 24px;
   background-color: var(--cream-color);
 }
-.chatDots{
-  width: 10px;
-  height: 10px;
-  border-radius: 20px;
-  background-color: var(--dark-color);
-}
-.aiMessage{
-    display: flex;
-    align-items: center;
-    gap: 14px;
+
+.userConversation{
+  align-self: flex-end;
+  padding: 12px 18px;
+  border-radius: 24px;
+  background-color: var(--sky-color);
 }
 
-.chatBuble{
-
-}
-
-.chatDots{}
-
-.chatForm{
+.inputContainer{
   display: flex;
   align-items: flex-end;
   gap: 16px;
 }
 
-.chatInput{
+#userInput{
   flex: 1;
   box-sizing: border-box;
   height: 122px;
@@ -638,7 +628,7 @@ produce SECTION
   background-color: var(--sky-color);
 }
 
-.chatForm .inputBtn{
+#sendBtn{
   background-color: var(--red-default-color);
   color: var(--white-color);
   padding:13px 26px;
@@ -646,7 +636,7 @@ produce SECTION
   margin: 0;
 }
 
-.chatForm .inputBtn:hover{
+#sendBtn:hover{
   background-color: var(--red-hover-color);
 }
 

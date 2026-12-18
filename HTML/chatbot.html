@@ -51,25 +51,18 @@
     <main class="chatSection">
 
         <div class="chatWindow">
-            <div class="chatLog">
+            <div id="chatLog">
 
-                <div class="aiMessage">
+                <div class="greetContainer">
                     <p class="logoNav">FRAM</p>
-                    <div class="aiResponse">
-                        <div class="chatDots"></div>
-                        <div class="chatDots"></div>
-                        <div class="chatDots"></div>
-                    </div>
-                    <p class="aiResponse">What can I help you with today?</p>
+                    <p class="greetMessage">What can I help you with today?</p>
                 </div>
 
-                <p class="userInput">Can you help with this?</p>
-
             </div>
-            <form class="chatForm">
-                <textarea class="chatInput" id="textFiled" name="textFiled" placeholder="Start conversation" aria-label="Your message" required></textarea>
-                <button class="inputBtn" type="submit" aria-label="send message">&uarr;</button>
-            </form>
+            <div class="inputContainer">
+                <textarea id="userInput" name="textFiled" placeholder="Start conversation" aria-label="Write a message"></textarea>
+                <button id="sendBtn" class="inputBtn" type="button" aria-label="send message">&uarr;</button>
+            </div>
 
         </div>
 
