@@ -8,9 +8,7 @@
 </head>
 <body class="chatPage">
 
-    <!--
-    Header
-    -->
+    <!--Header-->
     <header class="headerSection">
 
         <button id="navBtnOpen">
@@ -25,9 +23,7 @@
 
     </header>
 
-    <!--
-    Navbar
-    -->
+    <!--Navbar-->
     <nav id="navMenu" class="navOverlay">
         
         <div class="navHeader">
@@ -48,23 +44,19 @@
         
     </nav>
 
+    <!--Chat page main section-->
     <main class="chatSection">
 
+        <!--Controls the chat window elements-->
         <div class="chatWindow">
-            <div id="chatLog">
 
+            <div id="chatLog">
                 <div class="greetContainer">
                     <p class="logoNav">FRAM</p>
                     <p class="greetMessage">What can I help you with today?</p>
-                    <p class="greetMessage">
-                       <span class="messageLoading"></span>
-                       <span class="messageLoading"></span>
-                       <span class="messageLoading"></span>
-                    </p>
-                    <p class="errorMessage">Failed to connect. Wait and try again later.</p>
                 </div>
-
             </div>
+
             <div class="inputContainer">
                 <textarea id="userInput" name="textFiled" placeholder="Start conversation" aria-label="Write a message"></textarea>
                 <button id="sendBtn" class="inputBtn" type="button" aria-label="send message">&uarr;</button>
@@ -77,6 +69,7 @@
     </main>
 
     <script src="/JavaScript/index.js" defer></script>
+    <script src="/JavaScript/chat.js" defer></script
     
 </body>
 </html>
