@@ -13,22 +13,18 @@
 
     <!--Header-->
     <header class="headerSection">
-
         <button id="navBtnOpen">
                 <!--Note! Unicode for the icon. HTML=&#9776; JS=\u2630-->
             <span class="navIcon">&#9776;</span>
         </button>
-
          <a  class="logoNav" href="/index.html">FRAM</a>
         
-        <!--Output is used to display the result of an calculation: Add To Basket-->
+        <!--Output has no function, but can be used later to count items added-->
         <output class="displayCartNr">0</output>
-
     </header>
 
     <!--Navbar-->
-    <nav id="navMenu" class="navOverlay">
-        
+    <nav id="navMenu" class="navOverlay">      
         <div class="navHeader">
             <button id="navBtnClose">
                 <!--Note! Unicode for the icon. HTML=&#9776; JS=\u2630-->
@@ -41,8 +37,7 @@
             <li><a class="navLinks" href="/HTML/product.html">Products</a></li>
             <li><a class="navLinks" href="/HTML/chatbot.html">Chat</a></li>
             <li><a class="navLinks" href="">Checkout</a></li>
-        </ul>
-        
+        </ul> 
     </nav>
 
     <!--Main sections for the landing page-->
@@ -69,7 +64,7 @@
                 </div>
 
                 <img class="infoImg" src="/Images/vegetables.webp" loading="lazy" alt="Image of various vegetables">
-                <p class="infoText">New produce is added continuously as time goes by and the season change.</p>
+                <p class="infoText">New produce is added continuously as time goes by and the seasons change.</p>
                 <a class="linkBtn" href="/HTML/product.html">Browse our selection</a>
             </article>
 
@@ -81,14 +76,14 @@
                     <p class="infoText">All your questions answered</p>
                 </div>
 
-                <img class="infoImg" src="/Images/field.webp" loading="lazy" alt="Image of a man pointing his finger out towards the filed where produce is grown">
+                <img class="infoImg" src="/Images/field.webp" loading="lazy" alt="Image of a man pointing his finger out towards the field where produce is grown">
                 <p class="infoText">Our chatbot is updated on the latest products and answers your questions!</p>
                 <a class="linkBtn" href="/HTML/chatbot.html">Ask our chatbot!</a>
             </article>
 
         </section>
 
-        <!--Third section describing how the it works -->
+        <!--Third section describing how it works -->
         <section class="orderSection">
             <h2>This is how it works</h2>
             
@@ -121,7 +116,7 @@
                     <h3>swap & reuse</h3>
                     <p>
                         When we deliver your new order, simply leave your empty containers outside.
-                        We'll pick them up, clean them thoroughly, and reuse them for feature deliveries. 
+                        We'll pick them up, clean them thoroughly, and reuse them for future deliveries. 
                     </p>
                 </li>
             </ol>
@@ -154,9 +149,9 @@
             </p>
 
             <form class="inputForm">
-                <input class="fromInput" type="text" id="customerName" name="customerName" placeholder="First name" aria-label="Name" required >
+                <input class="fromInput" type="text" id="customerName" name="customerName" placeholder="First name" minlength="3" aria-label="Name" required >
 
-                <input class="fromInput" type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" aria-label="Email Address" required>
+                <input class="fromInput" type="email" id="customerEmail" name="customerEmail" placeholder="E-mail address" maxlength="100" aria-label="Email Address" required>
 
                 <button class="inputBtn" type="submit">Send</button>
             </form>
