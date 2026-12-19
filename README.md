@@ -1,6 +1,5 @@
 # Sustainable food delivery service - PRO1001 Frontend Essentials Exam
-## 1.0 Project Description
-
+## 1 Project Description
 #### Project Brief for the Sustainable Food Delivery Webshop: 
 A sustainable food delivery service in Norway connects customers with fresh products from local farms. Customers can browse and order groceries online, with deliveries made directly to their homes from partner farms. The service emphasises sustainability and supporting local agriculture. Now, the company wants to enhance their online presence with a new webshop that highlights their commitment to sustainability while making the ordering process easy and intuitive for customers.
 
@@ -10,7 +9,7 @@ Create an interactive website for the webshop. Implement the design provided in 
 ### 1.1 What it does
 The website created for FRAM uses HTML, CSS, JSON and JavaScript to create responsive and interactive solution. This enables customer to navigate through several pages and sections to learn about FRAM, explore products and how they operate. The responsiveness enables all platforms to view their website and will adjust to desktop, tablets and mobile. Customers can also interact with the websites menu, chat, and map.  
 
-### 1.2 what problem it solves
+### 1.2 What problem it solves
 The new website helps FRAM to enhance their online presence with a new webshop that highlights their commitment to sustainability. The problems is solved through a intuitive and responsive design. There is also easy access to information on products and popular products, their partners, order process, and a chatbot that can answer customer questions. 
 
 ### 1.3 The individual pages
@@ -46,18 +45,111 @@ The chat page has one main section which are the chat window. This page integrat
 | Chat page    | 100          | 100          | 100           | 100           |
 
 
-## 2.0 Setup & Installation
+## 2 Setup & Installation
+### 2.1 Open AI API key
+#### Recommended before getting the API key: 
+Create a folder called ENV and text file called key.txt. This is was used during the project to place the api key safely into a folder hidden from git during development and between testing. See section 4.0 Folder structure for more information.
 
-### 2.1 setup/installation required
-Describe any necessary setup/installation required, e.g. how to handle OpenAI key, Node if necessary, etc.
+#### How to attain the API key
+1. First visit https://platform.openai.com/login .
+2. Login or create an account.
+3. After login, go to "Manage" on the left hand panel and then press "API keys".
+4. At the top right corner, click `create new secret key`.
+5. Name it FRAM, choose your project or default, and a expiration date.
+6. Press `create key` and copy the key to the "key.txt" file in the ENV folder.
+7. Optionally: Use an existing API key and copy the key to the "key.txt" file in the ENV folder.
 
-## 3.0 How to Run Locally
-Explain how to actually run the application, e.g. open index.html directly in your browser, or Node-related commands if necessary.
+#### Where to place the API key
+1. Open the folder JavaScript in VS Code and click on Chat.js.
+2. In the chat.js file the following code below.
+```javascript
+const API_KEY = "API_KEY_HERE";
+```
+3. Form the "key.txt" file or your existing API key, paste the key between the brackets. 
+4. Start the project as described in "3.0 How to Run Locally" and visit the chat page to see if its working.
 
-## 4.0 Folder structure
+#### How to test the error message
+1. Open the folder JavaScript in VS Code and click on Chat.js.
+2. In the chat.js remove the API key between the brackets.
+3. Start the project as described in "3.0 How to Run Locally" and visit the chat page.
+4. Send a message in the chat  and the following message should appear `Failed to connect. Wait and try again later.`.
 
-## 5.0 Known Limitations
+### 2.2 Google maps
+The only prerequisite for using google maps in this solution is to have an active internet connection. No API keys or installments are need to make the map run as intended. 
+
+### 2.3 Product data in JSON
+
+#### Prerequisite:
+To add more variable products you need to have available images of other products or download. New images should be WebP or other formats that reduces the size and ensure performance is maintained. New images should be placed in the "Images" folder. If the image is a link and not downloaded locally, make sure you have an active internet connection.
+
+1. Open the folder JSON in VS Code and click on products.json.
+2. Paste the code below into the product data after the latest product.
+```JSON
+{
+    "prod_id": LATEST_ID_NUMBER,
+    "prod_title": "TITLE_OF_PRODUCT",
+    "prod_price": PRICE_NUMBER,
+    "prod_amount": AMOUNT_NUMBER,
+    "prodImg":"/Images/PRODUCT_IMAGE",
+    "alt_img":"ALTERNATIVE_TEXT",
+    "popular": TRUE or FALSE
+} 
+```
+3. Edit the values for the product data as wanted and save the file.
+4. Reload the page or start the application. 
+5. View the new products on the landing page or the products page.
+
+## 3 How to Run Locally
+#### Prerequisite:
+For this project Live Server has been actively used in development. Make sure you use Live Server or something similar to start the application. Go to extensions in VS Code and search for Live Server, find the one by Ritwick Dey, and install. Note: Google maps and the chat wont work without an active internet connection.
+
+### 3.1 How to run the application for desktop
+1. In the project root folder find `index.html` and open this file in VS Code.
+2. In VS Code in the bottom tab to the right, find `Go Live`.
+3. The application will start and open in the browser.
+4. Navigate freely through the website.
+
+### 3.2 How to run the application for mobil
+1. Follow the same steps as in 3.1 (No need to start application again if its running).
+2. Right click on the page and click inspect. 
+3. From the tab bar at top of the browser find the size options.
+4. Choose Tablet for to check first breakpoint or Mobile Large to Small.
+5. Optionally: Set dimensions to Responsive.
+6. From the right side of the website, drag the site towards the center to resize.
+7. Navigate freely through the website.
+
+## 4 Folder structure
+```
+* = Not included on GitHub
+Exam PRO1001 Frontend Essentials/
+├── .gitattributes
+├── .gitignore
+├── index.html
+├── LICENSE
+├── README.md
+├── .vscode/*
+├── CSS/
+│   └── style.css
+├── ENV/*
+│   └── key.txt*
+├── Fonts/
+|    ├── Arimo/
+|    │   └── Arimo-Regular.woff2
+|    └── Frank_Ruhl_Libre/
+|        └── FrankRuhlLibre-VariableFont_wght.woff2
+├── HTML/
+|   ├── chatbot.html
+│   └── product.html
+├── Images/
+│   └── All the images
+├── JavaScript/
+|   ├── chat.js
+│   └── index.js
+└── JSON/
+    └── products.json
+```
+## 5 Known Limitations
 Mention any known limitations, like no backend or database, and dependence on internet access for API calls.
 
-## 6.0 Future Improvements
+## 6 Future Improvements
 Your own ideas for expanding the solution, anything from UI improvements to extra features.
