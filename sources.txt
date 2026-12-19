@@ -71,6 +71,9 @@ https://www.w3schools.com/html/html_performance.asp
 HTML SEO and Meta Tags
 https://www.w3schools.com/html/html_seo_meta.asp
 
+Figma design
+https://www.figma.com/design/UoWtkuMtfSV0wKCOgsWZeB/PRO1001--Frontend-Essentials---Project-Assignment--Community-?node-id=3-2&p=f&t=OQQycnem0zq0GSSQ-0
+
 -----------------------------------------------------------------------------------
 Unused sources:
 Creating CSS carousels
