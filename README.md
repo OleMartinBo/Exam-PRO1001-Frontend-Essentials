@@ -23,7 +23,7 @@ There are three individual pages in this project which are the landing, product 
 
 #### 1.3.2 The landing page
 The landing page introduces FRAM and is separated into four sections.
-The hero section displays the FRAM logo and its slogan. The next section is informational and provides two containers: seasonal selection and ask us about anything. These are functional and will redirect the user to either the product or chatbot page through the buttons. The ask about anything section deviates from the design, as it was more fitting to redirect the user to the chatbot according to its header. The section explaining "how it works" tells a customer how the order process works and FRAM's circular service. This section also lets the user go to the product page in the first step "order groceries" through a link. The last section "popular produce" displays all the current popular produce and has a carousel on both the desktop and mobile versions. The customer can swipe the carousel if the desktop screen is small or when using a mobile. The "add to basket" buttons have no function connected to the basket in the header for this version.     
+The hero section displays the FRAM logo and slogan. The next section is informational and provides two containers: seasonal selection and ask us about anything. These are functional and will redirect the user to either the product or chatbot page through the buttons. The ask about anything section deviates from the design, as it was more fitting to redirect the user to the chatbot according to its header. The section explaining "how it works" tells a customer how the order process works and FRAM's circular service. This section also lets the user go to the product page in the first step "order groceries" through a link. The last section "popular produce" displays all the current popular produce and has a carousel on both the desktop and mobile versions. The customer can swipe the carousel if the desktop screen is small or when using a mobile. The "add to basket" buttons have no function connected to the basket in the header for this version.     
 
 #### 1.3.3 The product page
 The product page has two sections, the assortments and their partnering farms. The assortment section displays all the products FRAM has to offer. This section has no function as well to add products to the basket. The buttons only provide visual feedback that they are clickable. The partnering farms section integrates a Google Maps map through an iframe and the location is set to focus on Braastad Gaard, according to the design. The map is usable and selectable when shifting through the page.
@@ -50,7 +50,7 @@ The chat page has one main section which is the chat window. This page integrate
 #### Recommended before getting the API key: 
 Create a folder called ENV and a text file called key.txt. This was used during the project to place the API key safely into a folder hidden from GitHub during development and between testing. See section "4 Folder structure" for more information.
 
-#### How to attain the API key
+#### How to obtain the API key
 1. First visit https://platform.openai.com/login .
 2. Log in or create an account.
 3. After logging in, go to "Manage" on the left hand panel and then press "API keys".
@@ -66,7 +66,7 @@ Create a folder called ENV and a text file called key.txt. This was used during 
 const API_KEY = "API_KEY_HERE";
 ```
 3. From the "key.txt" file or your existing API key, copy and paste the key between the quotations. 
-4. Start the project as described in "3 How to Run Locally" and visit the chat page to see if its working.
+4. Start the project as described in "3 How to Run Locally" and visit the chat page to see if it is working.
 
 #### How to test the error message
 1. Open the folder JavaScript in VS Code and click on chat.js.
@@ -111,7 +111,7 @@ For this project Live Server has been actively used in development. Make sure yo
 4. Navigate freely through the website.
 
 ### 3.2 How to run the application for tablet or mobile
-1. Follow the same steps as in 3.1 (No need to start application again if its running).
+1. Follow the same steps as in 3.1 (No need to restart the application if it is already running).
 2. Right click on the page and click inspect. 
 3. From the tab bar at the top of the browser, find the screen size options.
 4. Choose Tablet to check the first breakpoint or Mobile Large to Small.
